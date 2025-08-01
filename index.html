@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LippWangsaff | Portfolio</title>
+    <link rel="stylesheet" href="lfz.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body data-theme="dark">
+
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo-container">
+                <svg class="preloader-logo" viewBox="0 0 100 100">
+                    <path d="M20,20 L80,20 L80,80 L20,80 Z" stroke-width="8" fill="none" />
+                </svg>
+            </div>
+            <div class="preloader-text">
+                <h2>LippWangsaff</h2>
+                <p>Loading Portfolio...</p>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="custom-cursor"></div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <header class="header">
+        <a href="#" class="logo">Lipp<span>Wangsaff</span></a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-right">
+            <div id="theme-toggle">
+                <i class='bx bxs-moon'></i>
+                <i class='bx bxs-sun'></i>
+            </div>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="home" id="home">
+            <div class="home-content">
+                <h1>LippWangsaff<span class="typing-cursor">|</span></h1>
+                <h3>
+                    <span class="text-rotator"></span>
+                </h3>
+                <p>"Code is poetry, and I'm here to write beautiful verses that solve real-world problems."</p>
+                <div class="btn-group">
+                    <a href="#skills" class="btn">Explore My Work</a>
+                    <a href="#" class="btn btn-secondary">
+                        <i class='bx bx-download'></i> Download CV
+                    </a>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="mailto:lipwngsf@gmail.com"><i class='bx bxs-envelope'></i></a>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <a href="#about"><i class='bx bx-chevron-down'></i></a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-container">
+                <div class="about-img">
+                    <img src="https://files.catbox.moe/zixcgs.jpg" alt="LippWangsaff">
+                </div>
+                <div class="about-content">
+                    <h3>Hi there! I'm LippWangsaff 👋</h3>
+                    <p>A passionate Full Stack Developer with expertise in modern web technologies, game development, and AI integration. I love creating digital experiences that solve real-world problems and bring ideas to life.</p>
+                    <ul class="about-details">
+                        <li><i class='bx bxs-user'></i> <span>22 Years Old</span></li>
+                        <li><i class='bx bxs-map'></i> <span>Central Java, Indonesia 🇮🇩</span></li>
+                        <li><i class='bx bxs-heart'></i> <span>Coding & Analysis</span></li>
+                        <li><i class='bx bx-code-alt'></i> <span>3+ Years Experience</span></li>
+                    </ul>
+                    <p class="quote">"The best way to predict the future is to create it through code."</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="journey" id="journey">
+            <h2 class="section-title">My <span>Journey</span></h2>
+            <div class="journey-timeline-container">
+                <div class="journey-timeline">
+                    <div class="timeline-line">
+                        <div class="timeline-line-progress"></div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class='bx bx-code-alt'></i></div>
+                        <div class="timeline-content">
+                            <h4>2020</h4>
+                            <h3>Started Programming Journey</h3>
+                            <p>Began learning web development with HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class='bx bx-layer'></i></div>
+                        <div class="timeline-content">
+                            <h4>2021</h4>
+                            <h3>Full Stack Development</h3>
+                            <p>Mastered React, Node.js, and database technologies.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class='bx bxs-game'></i></div>
+                        <div class="timeline-content">
+                            <h4>2022</h4>
+                            <h3>Game Development</h3>
+                            <p>Explored Unity and C# for creating interactive experiences.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class='bx bx-chip'></i></div>
+                        <div class="timeline-content">
+                            <h4>2023</h4>
+                            <h3>AI Integration</h3>
+                            <p>Specialized in AI/ML and prompt engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <h2 class="section-title">Tech <span>Stack</span></h2>
+            <p class="section-subtitle">A comprehensive overview of my technical expertise and proficiency levels.</p>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-react'></i> React</span> <span>95%</span></div>
+                        <div class="skill-progress-line"><span data-progress="95%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-nextjs'></i> Next.js</span> <span>90%</span></div>
+                        <div class="skill-progress-line"><span data-progress="90%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-typescript'></i> TypeScript</span> <span>88%</span></div>
+                        <div class="skill-progress-line"><span data-progress="88%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-tailwind-css'></i> Tailwind CSS</span> <span>92%</span></div>
+                        <div class="skill-progress-line"><span data-progress="92%"></span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-nodejs'></i> Node.js</span> <span>93%</span></div>
+                        <div class="skill-progress-line"><span data-progress="93%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bx-server'></i> Express</span> <span>90%</span></div>
+                        <div class="skill-progress-line"><span data-progress="90%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-mongodb'></i> MongoDB</span> <span>85%</span></div>
+                        <div class="skill-progress-line"><span data-progress="85%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class='bx bxl-postgresql'></i> PostgreSQL</span> <span>82%</span></div>
+                        <div class="skill-progress-line"><span data-progress="82%"></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="section-title">Let's Work <span>Together</span></h2>
+            <p class="section-subtitle">Ready to bring your ideas to life? Get in touch and let's create something amazing together.</p>
+            <div class="contact-container">
+                <h3>Get In Touch</h3>
+                <p>I'm always interested in new opportunities and exciting projects. Whether you need a full-stack developer, game developer, or AI integration specialist, I'd love to hear from you.</p>
+                <div class="contact-info">
+                    <a href="mailto:lipwngsf@gmail.com" class="info-item">
+                        <i class='bx bxs-envelope'></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>lipwngsf@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="tel:+6283143776050" class="info-item">
+                        <i class='bx bxs-phone'></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+62 831 4377 6050</p>
+                        </div>
+                    </a>
+                    <div class="info-item">
+                        <i class='bx bxs-map'></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Central Java, Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <h4>Follow Me</h4>
+                    <div class="social-icons">
+                         <a href="#"><i class='bx bxl-github'></i></a>
+                         <a href="#"><i class='bx bxl-linkedin'></i></a>
+                         <a href="#"><i class='bx bxl-twitter'></i></a>
+                         <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-content">
+             <div class="footer-about">
+                 <a href="#" class="logo">Lipp<span>Wangsaff</span></a>
+                 <p>Full Stack Developer passionate about creating innovative solutions through clean code, creative design, and cutting-edge technology.</p>
+                 <q>"Code is like humor. When you have to explain it, it's bad."</q>
+                 <span>- Cory House</span>
+             </div>
+             <div class="footer-links">
+                 <h4>Quick Links</h4>
+                 <ul>
+                     <li><a href="#home">Home</a></li>
+                     <li><a href="#about">About</a></li>
+                     <li><a href="#journey">Journey</a></li>
+                     <li><a href="#skills">Skills</a></li>
+                     <li><a href="#contact">Contact</a></li>
+                 </ul>
+             </div>
+             <div class="footer-services">
+                 <h4>Services</h4>
+                 <ul>
+                     <li>Web Development</li>
+                     <li>Game Development</li>
+                     <li>AI Integration</li>
+                     <li>Mobile Apps</li>
+                     <li>UI/UX Design</li>
+                 </ul>
+             </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 LippWangsaff. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#home" class="scroll-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+
+    <script src="lfz.js"></script>
+</body>
+</html>
